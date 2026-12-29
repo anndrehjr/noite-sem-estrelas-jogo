@@ -90,14 +90,17 @@ Cada elemento leva vantagem sobre o seguinte. Luz e sombra se machucam mais entr
 
 | Rank | Nome | Personagens |
 |:---:|:---|:---:|
+| **X** | Lenda | 1 |
 | **SSS** | Eclipse | 5 |
-| **SS** | Cometa | 13 |
+| **SS** | Cometa | 12 |
 | **S** | Estrela | 20 |
 | **A** | Farol | 17 |
 | **B** | Fogueira | 15 |
 | **C** | Vela | 16 |
 | **D** | Faísca | 14 |
 | **E** | Fagulha | 9 |
+
+O rank **X** fica acima de todos e só tem um dono: o **Mago Rafael**, o Mago Lendário, que chega a **25 estrelas**.
 
 São **45 de ataque, 26 de controle, 22 de apoio e 16 de defesa**. Cada um tem ficha, elemento, golpes e uma arma só sua.
 
@@ -108,7 +111,7 @@ São **45 de ataque, 26 de controle, 22 de apoio e 16 de defesa**. Cada um tem f
 </tr>
 </table>
 
-- **Evolução**: nível até 100, até 15 estrelas e despertar para S, SS e SSS.
+- **Evolução**: nível até 100, até 15 estrelas (25 para o Mago Lendário) e despertar para S, SS e SSS.
 - **123 laços**: juntar quem tem história em comum deixa o time mais forte, e os laços também sobem de nível.
 - **Montagem ajudada**: o jogo sugere trocas e monta o time para a fase com um toque.
 
@@ -155,10 +158,10 @@ São **58 inimigos e chefes** pelo caminho, das criaturas de lanterna aos nomes 
 
 Uma Roda chama **pessoas**, a outra forja **armas**. Os selos só se ganham jogando: **não existe compra com dinheiro**. As chances ficam sempre à mostra.
 
-| Rank | SSS | SS | S | A | B | C | D | E |
-|:---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-| **Chance** | 0,1% | 1% | 2% | 4% | 17,9% | 25% | 25% | 25% |
-| **Garantido em até** | 100 tiros | 50 tiros | 30 tiros | 10 tiros | — | — | — | — |
+| Rank | X | SSS | SS | S | A | B | C | D | E |
+|:---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| **Chance** | 0,05% | 0,1% | 1% | 2% | 4% | 17,85% | 25% | 25% | 25% |
+| **Garantido em até** | — | 100 tiros | 50 tiros | 30 tiros | 10 tiros | — | — | — | — |
 
 Tem **tiro grátis todo dia**, e quem já mora na casa volta como pedaço para a próxima estrela.
 
