@@ -16,9 +16,9 @@ De graça, sem anúncio e sem compra. Não precisa instalar nem criar conta.
 
 <table align="center">
 <tr>
-<td align="center"><h2>108</h2>personagens</td>
-<td align="center"><h2>108</h2>armas próprias</td>
-<td align="center"><h2>120</h2>laços</td>
+<td align="center"><h2>109</h2>personagens</td>
+<td align="center"><h2>109</h2>armas próprias</td>
+<td align="center"><h2>123</h2>laços</td>
 <td align="center"><h2>200</h2>fases</td>
 <td align="center"><h2>10</h2>capítulos</td>
 <td align="center"><h2>58</h2>inimigos e chefes</td>
@@ -68,7 +68,7 @@ Você escolhe com quem começar, **Akio**, **Nara**, **Mila** ou **Beno**, e a e
 </tr>
 </table>
 
-Rubi, Sombra, Emily, Andreas, Kael, Akemi e Adrian têm vídeo próprio em tela cheia.
+**13 personagens** têm vídeo próprio em tela cheia: Rubi, Sombra, Emily, Andreas, Kael, Akemi, Adrian, Mago Rafael, Morgana, Carmilla, Liz, Shin e Alaric.
 
 ### Os nove elementos
 
@@ -86,12 +86,12 @@ Cada elemento leva vantagem sobre o seguinte. Luz e sombra se machucam mais entr
 
 <img src="imagens/sss.webp" alt="Os cinco personagens SSS: Rubi Valmont, Sombra, Emily Kiss, Andreas Silver e Kael" width="100%">
 
-<img src="imagens/elenco.webp" alt="Os 108 personagens separados por rank" width="100%">
+<img src="imagens/elenco.webp" alt="Os 109 personagens separados por rank" width="100%">
 
 | Rank | Nome | Personagens |
 |:---:|:---|:---:|
 | **SSS** | Eclipse | 5 |
-| **SS** | Cometa | 12 |
+| **SS** | Cometa | 13 |
 | **S** | Estrela | 20 |
 | **A** | Farol | 17 |
 | **B** | Fogueira | 15 |
@@ -99,7 +99,7 @@ Cada elemento leva vantagem sobre o seguinte. Luz e sombra se machucam mais entr
 | **D** | Faísca | 14 |
 | **E** | Fagulha | 9 |
 
-São **45 de ataque, 25 de controle, 22 de apoio e 16 de defesa**. Cada um tem ficha, elemento, golpes e uma arma só sua.
+São **45 de ataque, 26 de controle, 22 de apoio e 16 de defesa**. Cada um tem ficha, elemento, golpes e uma arma só sua.
 
 <table>
 <tr>
@@ -109,7 +109,7 @@ São **45 de ataque, 25 de controle, 22 de apoio e 16 de defesa**. Cada um tem f
 </table>
 
 - **Evolução**: nível até 100, até 15 estrelas e despertar para S, SS e SSS.
-- **120 laços**: juntar quem tem história em comum deixa o time mais forte, e os laços também sobem de nível.
+- **123 laços**: juntar quem tem história em comum deixa o time mais forte, e os laços também sobem de nível.
 - **Montagem ajudada**: o jogo sugere trocas e monta o time para a fase com um toque.
 
 ---
